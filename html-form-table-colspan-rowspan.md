@@ -77,6 +77,9 @@
 		<tr>
 			<td></td>
 			<td rowspan="2"><input type="submit" name="okBtn" value ="OK" ></td>
+<!또는 이방법도 있음!!!!>
+<td colspan="2" align="center"><input type="submit" name="okBtn" value ="OK" ></td>
+<!align이 td속성으로 들어와야함!!!!!>
 		</tr>
 		
 	</table>
